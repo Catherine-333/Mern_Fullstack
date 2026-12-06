@@ -1,0 +1,152 @@
+<script>
+
+    // Task-1 (Count positive, negative and zeros)
+
+let array=[5, -2, 0, 8, -4, 0]
+
+positive = 0;
+negative = 0;
+zero = 0;
+
+for(let i=0;i<array.length;i++){
+
+if(array[i]>0){
+    positive++;
+}
+else if(array[i]<0){
+    negative++;
+
+}
+else{
+    zero++;
+}
+
+}
+console.log("positive",positive);
+console.log("negative",negative);
+console.log("zoro",zero);
+
+// Taask-2 (Copy only odd numbers into a new array)
+
+let arr = [10, 15, 20, 25, 30, 35];
+
+let odd = [];
+let j = 0;
+
+for (let i = 0; i < arr.length; i++) {
+
+    if (arr[i] % 2 !== 0) {
+        odd[j] = arr[i];
+        j++;
+    }
+
+}
+
+console.log(odd);
+
+
+// Task-3  (Find the last index of the target)
+
+let arrey = [10, 20, 30, 20, 40];
+
+let target = 20;
+let lastIndex = -1;
+
+for (let i = 0; i < arrey.length; i++) {
+
+    if (arrey[i] === target) {
+        lastIndex = i;
+    }
+
+}
+
+console.log(lastIndex);
+
+
+// Task-4 (Copy elements into a new array in reverse order)
+
+
+
+let arey = [10, 20, 30, 40];
+
+let reverse = [];
+let k = 0;
+
+for (let i = arey.length - 1; i >= 0; i--) {
+
+    reverse[k] = arey[i];
+    k++;
+
+}
+
+console.log(reverse);
+
+
+// TAsk-5 (Find the second smallest distinct number)
+
+
+let num = [8, 3, 1, 1, 2, 5];
+
+let smallest = Infinity;
+let secondSmallest = Infinity;
+
+for (let i = 0; i < num.length; i++) {
+
+    if (num[i] < smallest) {
+
+        secondSmallest = smallest;
+        smallest = num[i];
+
+    }
+    else if (num[i] > smallest && num[i] < secondSmallest) {
+
+        secondSmallest = num[i];
+
+    }
+
+}
+
+console.log(secondSmallest);
+
+
+
+// Task-6 (Print each element on a new line)
+
+let arrnumber = [10, 20, 30];
+
+for (let i = 0; i < arrnumber.length; i++) {
+
+    console.log(arrnumber[i]);
+
+}
+
+// Task-7 (Find the sum of all elements)
+
+let number = [5, 10, 15];
+
+let sum = 0;
+
+for (let i = 0; i < number.length; i++) {
+
+    sum = sum + number[i];
+
+}
+
+console.log(sum);
+
+
+// task-8(Print only the even numbers)
+
+
+let numbers = [1, 2, 3, 4, 5, 6];
+
+for (let i = 0; i < numbers.length; i++) {
+
+    if (numbers[i] % 2 === 0) {
+
+        console.log(numbers[i]);
+
+    }
+
+}
+</script>
