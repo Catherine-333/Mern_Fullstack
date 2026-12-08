@@ -1,0 +1,123 @@
+<script>
+// // Task-1  forEach() 
+
+// const number = [3, 5, 9, 10, 12, 14];
+
+// number.forEach((value) => {
+//     if (value % 3 === 0) {
+//         console.log(value);
+//     }
+// });
+
+
+// forEach()- Executes a function for each array element.
+
+// // Task-2 map()
+
+
+// const arrobj =[{course:"react"},{course:"JS"},{course:"Node"},{course:"HTML"},{course:"CSS"}]
+
+// const result = arrobj.map((value) => {
+//     return value.course;
+// });
+
+// console.log(result);
+
+//  map() - Creates a new array by transforming elements.
+
+
+// Task 3  find()
+
+// const arrobj=[
+// {name:"react",price:25000},
+// { name: "Node", price: 36000 },
+// { name: "js", price: 15000 },
+// { name: "html", price: 10000 }];
+
+
+// const arr = arrobj.find((item)=>item.price>30000);
+// console.log(arr);
+
+
+// Task 4 filter() 
+
+
+// const arrobj = [
+//     { name: "react", price: 5000 },
+//     { name: "Node", price: 36000 },
+//     { name: "js", price: 6000 },
+//     { name: "html", price: 10000 },
+//     { name: "CSS", price: 4000 }
+// ];
+
+// const array = arrobj.filter((item) => item.price <= 7000);
+
+// console.log(array);
+
+
+// filter(): Creates a new array with matching elements.
+
+
+//  Task-5 Reduce()
+
+// const arrobj = [
+//     { name: "react", price: 25000 },
+//     { name: "Node", price: 36000 },
+//     { name: "js", price: 15000 },
+//     { name: "html", price: 10000 },
+//     { name: "CSS", price: 4000 }
+// ];
+
+
+// // // Calculate total price
+
+// const total = arrobj.reduce((sum, item) => {
+//     return sum + item.price;
+// }, 0);
+
+
+// // Calculate average price
+
+// const average = total / arrobj.length;
+
+// console.log("Total Price:", total);
+// console.log("Average Price:", average);
+
+
+
+// Task-6 
+const objarr = [
+    { name: "React", price: 25000 },
+    { name: "Node", price: 36000 },
+    { name: "JS", price: 5000 },
+    { name: "HTML", price: 10000 },
+    { name: "CSS", price: 8000 }
+];
+
+const result = objarr.find((item) => {
+    return item.price >= 5000 && item.price <= 10000;
+});
+
+console.log(result);
+
+
+const result2 = objarr.filter((item) => {
+    return item.price >= 5000 && item.price <= 10000;
+});
+
+console.log(result2);
+
+
+
+// Interview follow-up: What does each method return if you search for courses above ₹40,000?
+
+
+
+const result3 = objarr.find((item) => item.price > 40000);
+
+const result4 = objarr.filter((item) => item.price > 40000);
+
+console.log(result3);
+console.log(result4);
+
+</script>
