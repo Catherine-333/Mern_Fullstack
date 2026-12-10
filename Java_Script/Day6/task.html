@@ -1,0 +1,193 @@
+<script>
+
+// Task 1 – Greeting Message (Callback)
+
+// Create a function that accepts a username and a callback function.
+
+// Pass the username to the callback.
+
+// Display a welcome message.
+
+// Expected Output
+
+// Hello Mukund, Welcome to JavaScript!
+
+
+// function welcome(username) {
+//     console.log("Hello " + username + ", Welcome to JavaScript!");
+// }
+
+// function user(callback) {
+//     callback("Catherine");
+// }
+
+// user(welcome);
+
+
+
+// Task 2 – Counter (Closure)
+// Create an outer function with a count variable initialized to 0.
+
+// Return an inner function.
+
+// Increase the count by 1 whenever the inner function is called.
+
+// Expected Output
+
+// 1,2,3,4,5
+
+
+
+// function add() {
+//     let count = 0;
+
+//     return function () {
+//         count++;
+//         console.log(count);
+//     };
+// }
+
+// let counter = add();
+
+// counter();
+// counter();
+// counter();
+// counter();
+// counter();
+
+
+
+// Task 3 – Odd or Even (Promise)
+// Create a Promise that accepts a number through a function.
+
+// If the number is even, use resolve().
+
+// If the number is odd, use reject().
+
+// Handle the result using .then() and .catch().
+
+// Expected Output
+
+// Input: 10
+// Even Number
+
+// Input: 7
+// Odd Number
+
+
+
+// const checkNumber=(num)=>{
+// const promise=new Promise((resolve,reject)=>{
+//   if(num%2===0){
+//     resolve("Even Number")
+//   }
+
+//   else{
+// reject("Odd Number")
+//   }
+// })
+//   promise.then((data)=>{
+//     console.log(data);
+    
+//   })
+//    .catch((error)=>{
+//     console.log(error);
+    
+//   })
+
+// }
+// checkNumber(10)
+// checkNumber(7)
+
+
+// Task 4 – Delayed Message (Async/Await)
+// Create a Promise using setTimeout().
+
+// Wait for 3 seconds.
+
+// Use async and await to display the message.
+
+// Expected Output
+
+// Loading...
+// Data Received Successfully
+// Process Completed
+
+
+
+
+// const promise = new Promise((resolve, reject) => {
+
+//     setTimeout(() => {
+//         resolve("Data Received Successfully");
+//     }, 3000);
+
+// });
+
+// const datas = async () => {
+
+//     console.log("Loading...");
+
+//     const result = await promise;
+
+//     console.log(result);
+
+//     console.log("Promise Completed");
+
+// }
+
+// datas();
+
+
+
+// Task 5 – Fetch User Details (Fetch API)
+// API: https://jsonplaceholder.typicode.com/users
+
+// Fetch user details using async/await.
+
+// Display the name, email and city of each user.
+
+// Use forEach() or map().
+
+// Handle errors using try/catch.
+
+// Expected Output
+
+// Name  : Leanne Graham
+// Email : Sincere@april.biz
+// City  : Gwenborough
+
+
+
+
+
+
+
+const fetchUsers = async () => {
+
+    try {
+
+        const response = await fetch("https://dummyjson.com/products");
+
+        const data = await response.json();
+
+        data.products.forEach((user) => {
+
+            console.log(user.title);
+            console.log(user.price);
+
+        });
+
+    }
+    catch (error) {
+
+        console.log("Error:", error);
+
+    }
+
+}
+
+fetchUsers();
+
+
+</script>
