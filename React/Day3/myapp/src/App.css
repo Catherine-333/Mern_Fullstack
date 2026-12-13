@@ -1,0 +1,178 @@
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #15803d;
+  box-shadow: 0 2px 8px rgb(0 0 0 / 12%);
+}
+
+.site-nav {
+  display: flex;
+  max-width: 1200px;
+  min-height: 64px;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.site-brand,
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+}
+
+.site-brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+.nav-links {
+  display: flex;
+  gap: 24px;
+}
+
+.nav-links a:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.store {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 24px;
+  color: #1f2937;
+  font-family: Arial, sans-serif;
+}
+
+.store h1 {
+  margin: 0;
+  text-align: center;
+  font-size: 2rem;
+}
+
+.store-subtitle {
+  margin: 8px 0 32px;
+  color: #6b7280;
+  text-align: center;
+}
+
+.fruit-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 20px;
+}
+
+.fruit-card {
+  position: relative;
+  display: flex;
+  min-height: 250px;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 18px 18px;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 4px 14px rgb(0 0 0 / 6%);
+}
+
+.discount-badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  border-radius: 999px;
+  background: #dcfce7;
+  padding: 5px 9px;
+  color: #15803d;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.fruit-icon {
+  margin: 18px 0 10px;
+  font-size: 3.5rem;
+}
+
+.fruit-card h2 {
+  margin: 4px 0 12px;
+  font-size: 1.15rem;
+}
+
+.fruit-prices {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.current-price {
+  color: #15803d;
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.original-price {
+  color: #9ca3af;
+  text-decoration: line-through;
+}
+
+.buy-button {
+  width: 100%;
+  margin-top: auto;
+  border: 0;
+  border-radius: 8px;
+  background: #16a34a;
+  padding: 10px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 0.95rem;
+  font-weight: 700;
+}
+
+.buy-button:hover {
+  background: #15803d;
+}
+
+.fruit-section,
+.site-footer section {
+  scroll-margin-top: 84px;
+}
+
+.site-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 32px;
+  background: #f3f4f6;
+  padding: 32px max(24px, calc((100% - 1152px) / 2));
+  color: #374151;
+}
+
+.site-footer h2 {
+  margin: 0 0 8px;
+  font-size: 1.1rem;
+}
+
+.site-footer p {
+  margin: 0;
+  color: #6b7280;
+}
+
+@media (max-width: 480px) {
+  .site-nav {
+    min-height: 60px;
+    padding: 0 16px;
+  }
+
+  .nav-links {
+    gap: 12px;
+  }
+
+  .nav-links a {
+    font-size: 0.9rem;
+  }
+
+  .site-footer {
+    flex-direction: column;
+  }
+}
